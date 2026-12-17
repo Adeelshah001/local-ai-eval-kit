@@ -1,0 +1,17 @@
+[
+  {"id": 1, "expected": "bug", "text": "My laptop battery dies in 20 minutes after the update."},
+  {"id": 2, "expected": "billing", "text": "Where can I download my invoice for last month?"},
+  {"id": 3, "expected": "bug", "text": "The app crashes every time I tap export to CSV."},
+  {"id": 4, "expected": "billing", "text": "Can I switch my plan from monthly to yearly?"},
+  {"id": 5, "expected": "feedback", "text": "Thanks, the new dark mode looks great!"},
+  {"id": 6, "expected": "bug", "text": "Search freezes whenever I type a special character like # or &."},
+  {"id": 7, "expected": "billing", "text": "I was charged twice on my Visa card this morning."},
+  {"id": 8, "expected": "feedback", "text": "It would be nice to have keyboard shortcuts for archiving items."},
+  {"id": 9, "expected": "bug", "text": "Notifications never show up on Android 15 even though permissions are on."},
+  {"id": 10, "expected": "billing", "text": "How do I cancel my subscription before the renewal date?"},
+  {"id": 11, "expected": "feedback", "text": "The new tablet layout is way easier to read than before."},
+  {"id": 12, "expected": "bug", "text": "My saved filters disappear every time I log out and back in."},
+  {"id": 13, "expected": "billing", "text": "Do you offer a student discount for university emails?"},
+  {"id": 14, "expected": "feedback", "text": "Love the offline mode, though a weekly summary chart would help."},
+  {"id": 15, "expected": "bug", "text": "Uploaded PNG images turn completely black after saving."}
+]

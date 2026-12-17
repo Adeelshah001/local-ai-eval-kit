@@ -1,0 +1,15 @@
+file,status,top_label,confidence
+01_golden_retriever.jpg,ok,golden retriever,0.9779
+02_cat.jpg,ok,"tabby, tabby cat",0.6453
+03_coffee_mug.jpg,ok,espresso,0.7838
+05_bicycle.jpg,ok,"mountain bike, all-terrain bike, off-roader",0.6872
+08_airplane.jpg,ok,airliner,0.996
+09_acoustic_guitar.jpg,ok,acoustic guitar,0.9448
+10_sunflower.jpg,needs_review,planetarium,0.1461
+11_lighthouse.jpg,ok,"beacon, lighthouse, beacon light, pharos",0.9617
+12_panda.jpg,needs_review,"walking stick, walkingstick, stick insect",0.486
+13_strawberry.jpg,ok,strawberry,0.9928
+14_wristwatch.jpg,ok,"stopwatch, stop watch",0.5196
+15_keyboard.jpg,ok,"computer keyboard, keypad",0.8611
+16_broken.jpg,flagged_corrupt,,
+17_tiny_icon.png,flagged_too_small,,
